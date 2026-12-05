@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cartão de download — Consultor Claro Pedro</title>
+<style>
+  :root {
+    --red: #DA291C;
+    --red-dark: #B51E13;
+    --ink: #1F2328;
+    --muted: #63656F;
+    --line: #E6E6EC;
+    --green: #0E7A4B;
+  }
+  * { box-sizing: border-box; }
+  @page { size: A4 portrait; margin: 0; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .sheet {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 18mm 14mm;
+    display: flex;
+    flex-direction: column;
+    gap: 10mm;
+  }
+  .card {
+    width: 100%;
+    height: 118mm;
+    border: 1px solid var(--line);
+    border-radius: 7mm;
+    overflow: hidden;
+    display: flex;
+    background: #fff;
+    box-shadow: 0 3mm 10mm rgba(31, 35, 40, .12);
+    position: relative;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 7mm;
+    background: linear-gradient(180deg, var(--red), var(--red-dark));
+  }
+  .left {
+    flex: 1;
+    padding: 9mm 7mm 8mm 12mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 3mm; }
+  .brand__mark {
+    width: 13mm; height: 13mm; border-radius: 4mm;
+    background: var(--red); color: #fff;
+    display: grid; place-items: center;
+  }
+  .brand__mark svg { width: 8mm; height: 8mm; }
+  .brand__name { display: flex; flex-direction: column; line-height: 1; }
+  .brand__name strong { font-size: 14pt; letter-spacing: -.4pt; }
+  .brand__name span {
+    margin-top: 1.2mm;
+    font-size: 5.8pt;
+    font-weight: 800;
+    letter-spacing: 1.4pt;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0;
+    font-size: 28pt;
+    line-height: .94;
+    letter-spacing: -1.4pt;
+    font-weight: 900;
+  }
+  h1 span { color: var(--red); }
+  .sub {
+    margin: 2mm 0 0;
+    font-size: 9.5pt;
+    line-height: 1.35;
+    color: var(--muted);
+    max-width: 95mm;
+  }
+  .pill {
+    display: inline-block;
+    margin-top: 3.5mm;
+    padding: 1.4mm 3.2mm;
+    border-radius: 999px;
+    background: #F4F4F6;
+    color: var(--muted);
+    font-size: 6.4pt;
+    font-weight: 900;
+    letter-spacing: .3pt;
+  }
+  .steps {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 8pt;
+    line-height: 1.35;
+    color: #3C3F46;
+  }
+  .steps li { margin: 1.2mm 0; padding-left: 5mm; position: relative; }
+  .steps li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 900;
+  }
+  .right {
+    width: 66mm;
+    padding: 8mm 8mm 8mm 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .qr {
+    width: 52mm;
+    height: 52mm;
+    padding: 2mm;
+    border: 1px solid var(--line);
+    border-radius: 4mm;
+    background: #fff;
+  }
+  .qr img { width: 100%; height: 100%; display: block; }
+  .scan {
+    margin: 3mm 0 0;
+    font-size: 7.4pt;
+    font-weight: 800;
+    line-height: 1.25;
+  }
+  .url {
+    margin: 1.5mm 0 0;
+    font-size: 6.5pt;
+    font-weight: 700;
+    color: var(--red);
+    word-break: break-all;
+  }
+  .foot {
+    margin-top: 3mm;
+    padding-top: 2.5mm;
+    border-top: 1px solid var(--line);
+    width: 100%;
+    font-size: 6.4pt;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+  .cut {
+    display: flex;
+    align-items: center;
+    gap: 4mm;
+    color: #B9BAC2;
+    font-size: 6pt;
+    letter-spacing: 1pt;
+    text-transform: uppercase;
+  }
+  .cut::before, .cut::after {
+    content: "";
+    flex: 1;
+    border-top: 1px dashed #D5D6DD;
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="card">
+      <div class="left">
+        <div>
+          <div class="brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                <path d="M3 9.5a13 13 0 0 1 18 0"></path>
+                <path d="M6.5 13a8 8 0 0 1 11 0"></path>
+                <path d="M10 16.5a3 3 0 0 1 4 0"></path>
+                <circle cx="12" cy="19.5" r="1.1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </span>
+            <span class="brand__name">
+              <strong>Claro</strong>
+              <span>CONSULTOR DIGITAL</span>
+            </span>
+          </div>
+          <h1>Baixe o app<br><span>Consultor Claro Pedro</span></h1>
+          <p class="sub">Simule a economia, monte a proposta e envie o card pelo WhatsApp — direto do celular.</p>
+          <span class="pill">ANDROID 7+ &nbsp;•&nbsp; GRÁTIS &nbsp;•&nbsp; VERSÃO 1.4</span>
+        </div>
+        <ul class="steps">
+          <li>Aponte a câmera do celular para o QR ao lado.</li>
+          <li>Baixe o APK e permita a instalação.</li>
+          <li>Abra o app e trabalhe offline.</li>
+        </ul>
+      </div>
+      <div class="right">
+        <div class="qr"><img src="qr-download-publico.png" alt="QR para baixar o app"></div>
+        <p class="scan">Escaneie e baixe<br>em qualquer rede</p>
+        <p class="url">pedrohdev07.github.io/<br>consultor-claro-pedro-download</p>
+        <div class="foot">
+          Pedro · (85) 99440-3940<br>
+          Ferramenta de apoio à venda. Não é app oficial da Claro.
+        </div>
+      </div>
+    </div>
+
+    <div class="cut">recorte</div>
+
+    <div class="card">
+      <div class="left">
+        <div>
+          <div class="brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                <path d="M3 9.5a13 13 0 0 1 18 0"></path>
+                <path d="M6.5 13a8 8 0 0 1 11 0"></path>
+                <path d="M10 16.5a3 3 0 0 1 4 0"></path>
+                <circle cx="12" cy="19.5" r="1.1" fill="currentColor" stroke="none"></circle>
+              </svg>
+            </span>
+            <span class="brand__name">
+              <strong>Claro</strong>
+              <span>CONSULTOR DIGITAL</span>
+            </span>
+          </div>
+          <h1>Baixe o app<br><span>Consultor Claro Pedro</span></h1>
+          <p class="sub">Simule a economia, monte a proposta e envie o card pelo WhatsApp — direto do celular.</p>
+          <span class="pill">ANDROID 7+ &nbsp;•&nbsp; GRÁTIS &nbsp;•&nbsp; VERSÃO 1.4</span>
+        </div>
+        <ul class="steps">
+          <li>Aponte a câmera do celular para o QR ao lado.</li>
+          <li>Baixe o APK e permita a instalação.</li>
+          <li>Abra o app e trabalhe offline.</li>
+        </ul>
+      </div>
+      <div class="right">
+        <div class="qr"><img src="qr-download-publico.png" alt="QR para baixar o app"></div>
+        <p class="scan">Escaneie e baixe<br>em qualquer rede</p>
+        <p class="url">pedrohdev07.github.io/<br>consultor-claro-pedro-download</p>
+        <div class="foot">
+          Pedro · (85) 99440-3940<br>
+          Ferramenta de apoio à venda. Não é app oficial da Claro.
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

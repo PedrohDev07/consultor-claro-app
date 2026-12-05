@@ -3,6 +3,15 @@
 Página pública para baixar o app **Consultor Claro Pedro** em celulares Android,
 sem depender da Wi-Fi do computador.
 
+## Link público
+
+**https://pedrohdev07.github.io/consultor-claro-pedro-download/**
+
+- Download testado: HTTP 200, 149.097 bytes.
+- Tipo servido: `application/vnd.android.package-archive`.
+- QR: `qr-download-publico.png` (1200x1200).
+- Cartão A4 para imprimir: `cartao-download-publico.pdf`.
+
 ## O que tem aqui
 
 - `index.html` — página de download (GitHub Pages).

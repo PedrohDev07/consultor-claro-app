@@ -1,0 +1,63 @@
+============================================================
+  APP CONSULTOR CLARO PEDRO - DOWNLOAD PUBLICO
+  Pasta independente (nao altera o app original)
+============================================================
+
+LINK PUBLICO
+------------
+https://pedrohdev07.github.io/consultor-claro-pedro-download/
+
+Esse link funciona em qualquer rede, sem depender do seu
+computador ligado. Pode ser enviado por WhatsApp, e-mail ou
+colocado em um QR.
+
+QR CODE
+-------
+qr-download-publico.png  (1200 x 1200, aponta para o link acima)
+
+CARTAO PARA IMPRIMIR
+--------------------
+cartao-download-publico.pdf   (A4, 2 cartoes iguais)
+cartao-download-publico.html  (fonte para editar e gerar de novo)
+
+APK
+---
+Consultor-Claro-Pedro.apk
+Versao:  1.4 (versionCode 5)
+Tamanho: 149.097 bytes (145,6 KB)
+SHA-256: AFBFB1D7E7DC6C5E474F7676BE0495F2841AAADFBE94236C18646ABF55ED99EF
+
+O QUE FOI FEITO
+---------------
+- Pasta nova: Desktop\Consultor-Claro-Download-Publico
+- Repositorio publico: github.com/PedrohDev07/consultor-claro-pedro-download
+- Pagina publicada no GitHub Pages
+- Download do APK testado: HTTP 200, 149.097 bytes, MIME
+  application/vnd.android.package-archive
+- QR gerado e decodificado: aponta para o link publico
+- Nada foi alterado no app original, no site antigo, no
+  cartao de instalacao nem na pasta Consultor-Claro-App
+
+COMO ATUALIZAR NO FUTURO
+------------------------
+1. Gere o novo APK na pasta do projeto original.
+2. Copie o novo APK para esta pasta com o nome
+   Consultor-Claro-Pedro.apk.
+3. Atualize a versao/tamanho no index.html e no cartao.
+4. Rode:
+     git add .
+     git commit -m "Atualiza app para a versao X.Y"
+     git push
+5. O GitHub Pages publica em alguns minutos.
+
+SEGURANCA
+---------
+- O link e publico: qualquer pessoa com o endereco baixa o APK.
+- Nao coloque o arquivo claro-release.jks nem a senha aqui.
+- O app nao tem login. Cada instalacao comeca com a tabela e o
+  contato atuais; o vendedor troca em Engrenagem -> Meus dados.
+
+AVISO
+-----
+Ferramenta de apoio a venda do consultor.
+Nao e um aplicativo oficial da Claro.
