@@ -1,6 +1,6 @@
 ============================================================
   APP CONSULTOR CLARO - DOWNLOAD PUBLICO (VERSAO NEUTRA)
-  Pasta independente (nao altera o app original do Pedro)
+  Pasta independente (nao altera o app original)
 ============================================================
 
 LINK PUBLICO
@@ -29,7 +29,7 @@ SHA-256: 9EE9200B2BEC02C353294831131AFC5162CD2D805313E8AA80B9998B5D94B926
 
 VERSAO NEUTRA
 -------------
-O app NAO sai com o nome ou WhatsApp do Pedro.
+O app NAO sai com o nome ou WhatsApp de nenhum consultor.
 Ao abrir pela primeira vez, o vendedor ve o aviso para
 configurar os dados e preenche:
   Engrenagem -> Meus dados -> Seu nome / Seu WhatsApp.
@@ -43,7 +43,7 @@ O QUE FOI FEITO
 - Pagina publicada no GitHub Pages
 - Download do APK testado: HTTP 200, 149.097 bytes, MIME correto
 - QR gerado e decodificado
-- Teste no Android: sem "Pedro", sem telefone, card mostra
+- Teste no Android: sem nome pessoal, sem telefone, card mostra
   "Seu consultor Claro" e o bloco de contato fica oculto
 - Nada foi alterado no app original, no site antigo, no cartao
   de instalacao nem na pasta Consultor-Claro-App
