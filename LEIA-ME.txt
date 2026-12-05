@@ -1,5 +1,5 @@
 ============================================================
-  APP CONSULTOR CLARO - DOWNLOAD PUBLICO (VERSAO NEUTRA)
+  APP CONSULTOR CLARO - DOWNLOAD PUBLICO (VERSAO DE EQUIPE)
   Pasta independente (nao altera o app original)
 ============================================================
 
@@ -23,34 +23,42 @@ cartao-download-publico.html  (fonte para editar e gerar de novo)
 APK
 ---
 Consultor-Claro.apk
-Versao:  1.4 (versionCode 5)
+Versao:  1.5 (versionCode 6)
 Tamanho: 149.097 bytes (145,6 KB)
-SHA-256: 9EE9200B2BEC02C353294831131AFC5162CD2D805313E8AA80B9998B5D94B926
+SHA-256: 9AB552EFA1B0EBAED6AF356FB52F847913E521993D2E8235F3B53DCA5CD84D08
 
-VERSAO NEUTRA
--------------
-O app NAO sai com o nome ou WhatsApp de nenhum consultor.
-Ao abrir pela primeira vez, o vendedor ve o aviso para
-configurar os dados e preenche:
-  Engrenagem -> Meus dados -> Seu nome / Seu WhatsApp.
-O titulo padrao e "Consultor Claro".
+O QUE E TRAVADO (OPCAO A)
+-------------------------
+Editavel em Engrenagem -> Meus dados:
+  - Seu nome
+  - Seu WhatsApp (com DDD)
+
+Somente leitura:
+  - Planos, precos, selos e beneficios
+  - Titulo do simulador
+  - Frase da campanha
+  - Importacao de outra tabela
+
+O vendedor ainda gera o link do cliente e envia o card pelo
+WhatsApp normalmente. Cada celular tem seus proprios dados.
 
 O QUE FOI FEITO
 ---------------
-- Build neutro em Desktop\Consultor-Claro-Neutro-Build
+- Build de equipe em Desktop\Consultor-Claro-Neutro-Build
 - Pasta publica em Desktop\Consultor-Claro-Download-Publico
 - Repositorio publico: github.com/PedrohDev07/consultor-claro-app
 - Pagina publicada no GitHub Pages
-- Download do APK testado: HTTP 200, 149.097 bytes, MIME correto
-- QR gerado e decodificado
-- Teste no Android: sem nome pessoal, sem telefone, card mostra
-  "Seu consultor Claro" e o bloco de contato fica oculto
+- Teste no Android: tabela e campanha somente leitura,
+  nome/WhatsApp editaveis e salvos, link do cliente gerado
+  com o contato do vendedor e a tabela oficial
+- Tentativa de adulterar plano pela forca foi ignorada:
+  o app voltou para a tabela oficial ao salvar
 - Nada foi alterado no app original, no site antigo, no cartao
   de instalacao nem na pasta Consultor-Claro-App
 
 COMO ATUALIZAR NO FUTURO
 ------------------------
-1. Gere o novo APK neutro na pasta Consultor-Claro-Neutro-Build.
+1. Gere o novo APK de equipe na pasta Consultor-Claro-Neutro-Build.
 2. Copie para esta pasta como Consultor-Claro.apk.
 3. Atualize a versao/tamanho no index.html e no cartao.
 4. Rode:
