@@ -1,11 +1,14 @@
-# Consultor Claro Pedro — Download público
+# Consultor Claro — App do vendedor
 
-Página pública para baixar o app **Consultor Claro Pedro** em celulares Android,
+Página pública para baixar o app **Consultor Claro** em celulares Android,
 sem depender da Wi-Fi do computador.
+
+Esta é a **versão neutra**: o app começa sem nome e sem WhatsApp configurados.
+Cada vendedor preenche os próprios dados em **Engrenagem → Meus dados**.
 
 ## Link público
 
-**https://pedrohdev07.github.io/consultor-claro-pedro-download/**
+**https://pedrohdev07.github.io/consultor-claro-app/**
 
 - Download testado: HTTP 200, 149.097 bytes.
 - Tipo servido: `application/vnd.android.package-archive`.
@@ -15,10 +18,11 @@ sem depender da Wi-Fi do computador.
 ## O que tem aqui
 
 - `index.html` — página de download (GitHub Pages).
-- `Consultor-Claro-Pedro.apk` — app versão 1.4, assinado, pronto para instalar.
+- `Consultor-Claro.apk` — app versão 1.4, neutro, assinado.
 - `app-icon.png` — ícone usado na página.
-- `qr-download-publico.png` — QR que aponta para esta página (gerado após publicar).
-- `LEIA-ME.txt` — instruções rápidas para o consultor.
+- `qr-download-publico.png` — QR que aponta para esta página.
+- `cartao-download-publico.pdf` — cartão A4 com 2 QR codes.
+- `LEIA-ME.txt` — instruções rápidas.
 
 ## Dados do app
 
@@ -27,15 +31,14 @@ sem depender da Wi-Fi do computador.
 - Tamanho: `149.097` bytes (145,6 KB)
 - Android mínimo: 7.0 (API 24)
 - SHA-256 do APK:
-  `AFBFB1D7E7DC6C5E474F7676BE0495F2841AAADFBE94236C18646ABF55ED99EF`
-- Assinatura: v2 + v3, certificado
-  `f6f57b894baa597d2bacec4337b207ae5af058ebc6236f2aeaf41adc3a2fd482`
+  `9EE9200B2BEC02C353294831131AFC5162CD2D805313E8AA80B9998B5D94B926`
+- Assinatura: v2 + v3, mesmo certificado do app original.
 
 ## Como atualizar no futuro
 
-1. Gere o novo APK na pasta do projeto original (`Consultor-Claro-App`).
-2. Copie o novo APK para esta pasta, mantendo o nome `Consultor-Claro-Pedro.apk`.
-3. Atualize a versão/tamanho no `index.html`.
+1. Gere o novo APK neutro na pasta `Consultor-Claro-Neutro-Build`.
+2. Copie o APK para esta pasta como `Consultor-Claro.apk`.
+3. Atualize a versão/tamanho no `index.html` e no cartão.
 4. Faça commit e envie para o GitHub:
 
 ```powershell
@@ -44,14 +47,14 @@ git commit -m "Atualiza app para a versao X.Y"
 git push
 ```
 
-O GitHub Pages publica a nova versão em alguns minutos.
+O GitHub Pages publica em alguns minutos.
 
 ## Segurança
 
 - Não coloque o arquivo `claro-release.jks` nem a senha neste repositório.
 - O link é público: qualquer pessoa com o endereço pode baixar o APK.
-- O app não tem login. Cada instalação começa com a tabela/contato atuais;
-  o vendedor deve trocar em **Engrenagem → Meus dados**.
+- O app não tem login. Cada instalação começa neutra; o vendedor preenche
+  nome e WhatsApp em **Engrenagem → Meus dados**.
 
 ## Aviso
 

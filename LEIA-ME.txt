@@ -1,11 +1,11 @@
 ============================================================
-  APP CONSULTOR CLARO PEDRO - DOWNLOAD PUBLICO
-  Pasta independente (nao altera o app original)
+  APP CONSULTOR CLARO - DOWNLOAD PUBLICO (VERSAO NEUTRA)
+  Pasta independente (nao altera o app original do Pedro)
 ============================================================
 
 LINK PUBLICO
 ------------
-https://pedrohdev07.github.io/consultor-claro-pedro-download/
+https://pedrohdev07.github.io/consultor-claro-app/
 
 Esse link funciona em qualquer rede, sem depender do seu
 computador ligado. Pode ser enviado por WhatsApp, e-mail ou
@@ -22,27 +22,36 @@ cartao-download-publico.html  (fonte para editar e gerar de novo)
 
 APK
 ---
-Consultor-Claro-Pedro.apk
+Consultor-Claro.apk
 Versao:  1.4 (versionCode 5)
 Tamanho: 149.097 bytes (145,6 KB)
-SHA-256: AFBFB1D7E7DC6C5E474F7676BE0495F2841AAADFBE94236C18646ABF55ED99EF
+SHA-256: 9EE9200B2BEC02C353294831131AFC5162CD2D805313E8AA80B9998B5D94B926
+
+VERSAO NEUTRA
+-------------
+O app NAO sai com o nome ou WhatsApp do Pedro.
+Ao abrir pela primeira vez, o vendedor ve o aviso para
+configurar os dados e preenche:
+  Engrenagem -> Meus dados -> Seu nome / Seu WhatsApp.
+O titulo padrao e "Consultor Claro".
 
 O QUE FOI FEITO
 ---------------
-- Pasta nova: Desktop\Consultor-Claro-Download-Publico
-- Repositorio publico: github.com/PedrohDev07/consultor-claro-pedro-download
+- Build neutro em Desktop\Consultor-Claro-Neutro-Build
+- Pasta publica em Desktop\Consultor-Claro-Download-Publico
+- Repositorio publico: github.com/PedrohDev07/consultor-claro-app
 - Pagina publicada no GitHub Pages
-- Download do APK testado: HTTP 200, 149.097 bytes, MIME
-  application/vnd.android.package-archive
-- QR gerado e decodificado: aponta para o link publico
-- Nada foi alterado no app original, no site antigo, no
-  cartao de instalacao nem na pasta Consultor-Claro-App
+- Download do APK testado: HTTP 200, 149.097 bytes, MIME correto
+- QR gerado e decodificado
+- Teste no Android: sem "Pedro", sem telefone, card mostra
+  "Seu consultor Claro" e o bloco de contato fica oculto
+- Nada foi alterado no app original, no site antigo, no cartao
+  de instalacao nem na pasta Consultor-Claro-App
 
 COMO ATUALIZAR NO FUTURO
 ------------------------
-1. Gere o novo APK na pasta do projeto original.
-2. Copie o novo APK para esta pasta com o nome
-   Consultor-Claro-Pedro.apk.
+1. Gere o novo APK neutro na pasta Consultor-Claro-Neutro-Build.
+2. Copie para esta pasta como Consultor-Claro.apk.
 3. Atualize a versao/tamanho no index.html e no cartao.
 4. Rode:
      git add .
@@ -54,8 +63,7 @@ SEGURANCA
 ---------
 - O link e publico: qualquer pessoa com o endereco baixa o APK.
 - Nao coloque o arquivo claro-release.jks nem a senha aqui.
-- O app nao tem login. Cada instalacao comeca com a tabela e o
-  contato atuais; o vendedor troca em Engrenagem -> Meus dados.
+- O app nao tem login. Cada instalacao comeca neutra.
 
 AVISO
 -----
