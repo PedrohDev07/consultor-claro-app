@@ -3,23 +3,35 @@
 Página pública para baixar o app **Consultor Claro** em celulares Android,
 sem depender da Wi-Fi do computador.
 
-Esta é a **versão de equipe (1.5)**: a tabela, os preços, os benefícios, o
-título e a campanha são oficiais e ficam **somente leitura**. Cada vendedor
-edita apenas o próprio **nome e WhatsApp**.
+Esta é a **versão de equipe (1.6)**: a tabela oficial é atualizada pelo
+administrador e chega sozinha ao app quando o vendedor abre ou reabre com
+internet. Cada vendedor edita apenas o próprio **nome e WhatsApp**.
 
 ## Link público
 
 **https://pedrohdev07.github.io/consultor-claro-app/**
 
-- Download testado: HTTP 200, 149.097 bytes.
+- Download testado: HTTP 200, 153.193 bytes.
 - Tipo servido: `application/vnd.android.package-archive`.
 - QR: `qr-download-publico.png` (1200x1200).
 - Cartão A4 para imprimir: `cartao-download-publico.pdf`.
 
+## Painel da tabela oficial (só o administrador)
+
+**https://pedrohdev07.github.io/consultor-claro-tabela/**
+
+O painel lê e publica o arquivo `tabela.json` do repositório
+`github.com/PedrohDev07/consultor-claro-tabela`.
+
+Para publicar, o administrador precisa de um **token fino do GitHub** com
+permissão `Contents: Read and write` somente nesse repositório. O token fica
+salvo apenas no navegador dele. O passo a passo aparece na própria página do
+painel.
+
 ## O que tem aqui
 
 - `index.html` — página de download (GitHub Pages).
-- `Consultor-Claro.apk` — app versão 1.5, tabela oficial travada, assinado.
+- `Consultor-Claro.apk` — app versão 1.6, tabela oficial travada, assinado.
 - `app-icon.png` — ícone usado na página.
 - `qr-download-publico.png` — QR que aponta para esta página.
 - `cartao-download-publico.pdf` — cartão A4 com 2 QR codes.
@@ -28,12 +40,24 @@ edita apenas o próprio **nome e WhatsApp**.
 ## Dados do app
 
 - Pacote: `br.com.consultorclaropedro.app`
-- Versão: `1.5` (versionCode 6)
-- Tamanho: `149.097` bytes (145,6 KB)
+- Versão: `1.6` (versionCode 7)
+- Tamanho: `153.193` bytes (149,6 KB)
 - Android mínimo: 7.0 (API 24)
 - SHA-256 do APK:
-  `9AB552EFA1B0EBAED6AF356FB52F847913E521993D2E8235F3B53DCA5CD84D08`
+  `0E05FA186A64F26113FA3583DC30FB5B2D4724E2838DC9AE593D35999CB2A322`
 - Assinatura: v2 + v3, mesmo certificado do app original.
+
+## Como a atualização da tabela funciona
+
+1. O administrador publica no painel.
+2. O painel grava o `tabela.json` no GitHub e confirma pelo commit.
+3. Quando o vendedor abre ou reabre o app com internet, o app lê o commit
+   mais recente e baixa a tabela daquele commit.
+4. A tabela fica guardada no aparelho e continua valendo offline.
+5. Se o vendedor estiver com uma proposta na tela, o preço dela não muda no
+   meio da venda: a tabela nova passa a valer na próxima simulação.
+
+O app também tem o botão **Verificar agora** em **Engrenagem → Meus dados**.
 
 ## O que é travado e o que é editável
 
@@ -52,11 +76,11 @@ Somente leitura:
 O vendedor continua podendo gerar o link do cliente e enviar o card pelo
 WhatsApp normalmente.
 
-## Como atualizar no futuro
+## Como atualizar o APK no futuro
 
-1. Gere o novo APK neutro na pasta `Consultor-Claro-Neutro-Build`.
+1. Gere o novo APK de equipe na pasta `Consultor-Claro-Neutro-Build`.
 2. Copie o APK para esta pasta como `Consultor-Claro.apk`.
-3. Atualize a versão/tamanho no `index.html` e no cartão.
+3. Atualize a versão/tamanho/hash no `index.html`, no cartão e nos LEIA-ME.
 4. Faça commit e envie para o GitHub:
 
 ```powershell
@@ -73,6 +97,10 @@ O GitHub Pages publica em alguns minutos.
 - O link é público: qualquer pessoa com o endereço pode baixar o APK.
 - O app não tem login. Cada instalação começa neutra; o vendedor preenche
   nome e WhatsApp em **Engrenagem → Meus dados**.
+- O token do painel não fica no APK nem neste repositório. Ele só existe no
+  navegador do administrador.
+- A tabela oficial é pública (preços não são segredo). O token tem acesso
+  somente ao repositório da tabela, não ao APK.
 
 ## Aviso
 

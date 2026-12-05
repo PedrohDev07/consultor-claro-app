@@ -11,6 +11,16 @@ Esse link funciona em qualquer rede, sem depender do seu
 computador ligado. Pode ser enviado por WhatsApp, e-mail ou
 colocado em um QR.
 
+PAINEL DA TABELA OFICIAL (SO O ADMINISTRADOR)
+---------------------------------------------
+https://pedrohdev07.github.io/consultor-claro-tabela/
+
+O painel publica a tabela que todos os apps usam. Para publicar,
+gere um token fino do GitHub com permissao "Contents: Read and
+write" somente no repositorio consultor-claro-tabela. O passo a
+passo aparece na propria pagina do painel. O token fica salvo
+apenas no seu navegador.
+
 QR CODE
 -------
 qr-download-publico.png  (1200 x 1200, aponta para o link acima)
@@ -23,9 +33,21 @@ cartao-download-publico.html  (fonte para editar e gerar de novo)
 APK
 ---
 Consultor-Claro.apk
-Versao:  1.5 (versionCode 6)
-Tamanho: 149.097 bytes (145,6 KB)
-SHA-256: 9AB552EFA1B0EBAED6AF356FB52F847913E521993D2E8235F3B53DCA5CD84D08
+Versao:  1.6 (versionCode 7)
+Tamanho: 153.193 bytes (149,6 KB)
+SHA-256: 0E05FA186A64F26113FA3583DC30FB5B2D4724E2838DC9AE593D35999CB2A322
+
+COMO A TABELA ATUALIZA SOZINHA
+------------------------------
+1. Voce publica no painel.
+2. O painel grava o tabela.json no GitHub e confirma pelo commit.
+3. Quando o vendedor abre ou reabre o app com internet, ele
+   baixa a tabela nova daquele commit.
+4. A tabela fica salva no aparelho e continua valendo offline.
+5. Se houver uma proposta na tela, o preco dela nao muda no meio
+   da venda: a tabela nova vale na proxima simulacao.
+6. O vendedor tambem pode tocar em "Verificar agora" em
+   Engrenagem -> Meus dados.
 
 O QUE E TRAVADO (OPCAO A)
 -------------------------
@@ -46,21 +68,23 @@ O QUE FOI FEITO
 ---------------
 - Build de equipe em Desktop\Consultor-Claro-Neutro-Build
 - Pasta publica em Desktop\Consultor-Claro-Download-Publico
-- Repositorio publico: github.com/PedrohDev07/consultor-claro-app
+- Repositorios publicos:
+    github.com/PedrohDev07/consultor-claro-app
+    github.com/PedrohDev07/consultor-claro-tabela
 - Pagina publicada no GitHub Pages
-- Teste no Android: tabela e campanha somente leitura,
-  nome/WhatsApp editaveis e salvos, link do cliente gerado
+- Tabela oficial com sincronizacao automatica e cache offline
+- Testes no Android: tabela aplicada, contato preservado,
+  proposta nao muda no meio da venda, modo aviao usa a ultima
+  tabela, tabela invalida e ignorada, link do cliente gerado
   com o contato do vendedor e a tabela oficial
-- Tentativa de adulterar plano pela forca foi ignorada:
-  o app voltou para a tabela oficial ao salvar
 - Nada foi alterado no app original, no site antigo, no cartao
   de instalacao nem na pasta Consultor-Claro-App
 
-COMO ATUALIZAR NO FUTURO
-------------------------
+COMO ATUALIZAR O APK NO FUTURO
+------------------------------
 1. Gere o novo APK de equipe na pasta Consultor-Claro-Neutro-Build.
 2. Copie para esta pasta como Consultor-Claro.apk.
-3. Atualize a versao/tamanho no index.html e no cartao.
+3. Atualize a versao/tamanho/hash no index.html e no cartao.
 4. Rode:
      git add .
      git commit -m "Atualiza app para a versao X.Y"
@@ -71,7 +95,8 @@ SEGURANCA
 ---------
 - O link e publico: qualquer pessoa com o endereco baixa o APK.
 - Nao coloque o arquivo claro-release.jks nem a senha aqui.
-- O app nao tem login. Cada instalacao comeca neutra.
+- O token do painel nao fica no APK nem neste repositorio.
+- O token so tem acesso ao repositorio da tabela, nao ao APK.
 
 AVISO
 -----
