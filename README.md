@@ -3,7 +3,7 @@
 Página pública para baixar o app **Consultor Claro** em celulares Android,
 sem depender da Wi-Fi do computador.
 
-Esta é a **versão de equipe (1.6)**: a tabela oficial é atualizada pelo
+Esta é a **versão de equipe (1.7)**: a tabela oficial é atualizada pelo
 administrador e chega sozinha ao app quando o vendedor abre ou reabre com
 internet. Cada vendedor edita apenas o próprio **nome e WhatsApp**.
 
@@ -31,7 +31,7 @@ painel.
 ## O que tem aqui
 
 - `index.html` — página de download (GitHub Pages).
-- `Consultor-Claro.apk` — app versão 1.6, tabela oficial travada, assinado.
+- `Consultor-Claro.apk` — app versão 1.7, tabela oficial travada, assinado.
 - `app-icon.png` — ícone usado na página.
 - `qr-download-publico.png` — QR que aponta para esta página.
 - `cartao-download-publico.pdf` — cartão A4 com 2 QR codes.
@@ -40,11 +40,11 @@ painel.
 ## Dados do app
 
 - Pacote: `br.com.consultorclaropedro.app`
-- Versão: `1.6` (versionCode 7)
+- Versão: `1.7` (versionCode 8)
 - Tamanho: `153.193` bytes (149,6 KB)
 - Android mínimo: 7.0 (API 24)
 - SHA-256 do APK:
-  `0E05FA186A64F26113FA3583DC30FB5B2D4724E2838DC9AE593D35999CB2A322`
+  `A83F6F516EC955FA6426AF4D50403C7E05001D5277CC7F0AEE1515E77EBAC6B8`
 - Assinatura: v2 + v3, mesmo certificado do app original.
 
 ## Como a atualização da tabela funciona
