@@ -28,10 +28,26 @@ permissão `Contents: Read and write` somente nesse repositório. O token fica
 salvo apenas no navegador dele. O passo a passo aparece na própria página do
 painel.
 
+## Versão web para vendedor com iPhone
+
+**https://pedrohdev07.github.io/consultor-claro-app/iphone/**
+
+Abre no Safari, sem instalar nada. Tem a mesma tabela oficial, o mesmo
+cadeado (só nome e WhatsApp são editáveis) e gera o link do cliente e o card.
+
+No iPhone, o card pode ser compartilhado pelo botão **Compartilhar** ou
+salvo como imagem e anexado manualmente no WhatsApp.
+
+Dica: no Safari, toque em **Compartilhar → Adicionar à Tela de Início** para
+ficar com um ícone parecido com um app.
+
 ## O que tem aqui
 
 - `index.html` — página de download (GitHub Pages).
 - `Consultor-Claro.apk` — app versão 1.7, tabela oficial travada, assinado.
+- `iphone/index.html` — versão web para iPhone.
+- `iphone/manifest.json` — configuração para adicionar à Tela de Início.
+- `iphone/html2canvas.min.js` — geração do card no navegador.
 - `app-icon.png` — ícone usado na página.
 - `qr-download-publico.png` — QR que aponta para esta página.
 - `cartao-download-publico.pdf` — cartão A4 com 2 QR codes.

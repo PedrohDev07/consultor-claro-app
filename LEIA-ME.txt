@@ -11,6 +11,17 @@ Esse link funciona em qualquer rede, sem depender do seu
 computador ligado. Pode ser enviado por WhatsApp, e-mail ou
 colocado em um QR.
 
+VERSAO WEB PARA VENDEDOR COM IPHONE
+-----------------------------------
+https://pedrohdev07.github.io/consultor-claro-app/iphone/
+
+Abre no Safari, sem instalar. Tem a mesma tabela oficial, o
+mesmo cadeado (so nome e WhatsApp editaveis) e gera o link do
+cliente e o card.
+No iPhone, use "Compartilhar" para enviar o card ou salve a
+imagem e anexe no WhatsApp.
+Dica: Safari -> Compartilhar -> Adicionar a Tela de Inicio.
+
 PAINEL DA TABELA OFICIAL (SO O ADMINISTRADOR)
 ---------------------------------------------
 https://pedrohdev07.github.io/consultor-claro-tabela/
